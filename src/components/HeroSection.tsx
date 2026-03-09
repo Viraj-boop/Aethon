@@ -45,10 +45,10 @@ export default function HeroSection() {
         function drawImageProp(ctx: CanvasRenderingContext2D, img: HTMLImageElement, offsetX = 0.5, offsetY = 0.5) {
             const w = window.innerWidth;
             const h = window.innerHeight;
-            let iw = img.width,
-                ih = img.height,
-                r = Math.min(w / iw, h / ih),
-                nw = iw * r,
+            const iw = img.width;
+            const ih = img.height;
+            const r = Math.min(w / iw, h / ih);
+            let nw = iw * r,
                 nh = ih * r,
                 cx, cy, cw, ch, ar = 1;
 
